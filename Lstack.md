@@ -1,6 +1,6 @@
 # Lstack
 
-> 航宇自己的 Agent 工作流。对标 Lauren Tan 的 pstack（Potato Stack），L 取自姓氏首字母。
+> 自建的 Agent 工作流。对标 Lauren Tan 的 pstack（Potato Stack），L 取自姓氏首字母。
 > 一句话：**入口锁范围，过程靠环境，出口验证据，人也被约束。**
 > 元原则：**env 化——站在“住客 bot”视角设计环境，动接口层不动库存层，让住客做得又快又准：准 = Easier + Understandable，快 = Faster + 可触及性。**
 > 全部能力以 skill 形式提供，位于 `.agents/skills/`。
@@ -9,7 +9,7 @@
 
 ## 与 pstack 的分工
 
-| | pstack（土豆姐） | Lstack（航宇） |
+| | pstack（土豆姐） | Lstack |
 |---|---|---|
 | 入口 | `/poteto-mode` | `/l-mode` |
 | 强项 | 过程约束：代码库、lint、验证、并行 | 开工前把关：范围、查证、文档清晰度 |
@@ -190,7 +190,7 @@ python <skill>/scripts/l-check.py fast     <repo>      # git diff 快车道阈�
 
 | 环境 | skills | 工作区文件 | 复制方式 |
 |---|---|---|---|
-| DSH | `~/.dsh/skills/`（17） | `D:/Documents/deepseek-harness/default-workspace/` | 实体副本 |
+| DSH | `~/.dsh/skills/`（17） | `D:/.../default-workspace/` | 实体副本 |
 | WorkBuddy | `~/.workbuddy/skills/`（17） | 本工作区（AGENTS.md / DEFERRED.md / corrections.tsv） | 实体副本 |
 | Zcode | `~/.agents/skills/`（17 实体）+ `~/.zcode/skills/`（17 junction） | **未装**：`~/.zcode/workspace/` 是每会话一个 UUID 目录，无稳定工作区可落 AGENTS.md | 实体 + 目录链接 |
 

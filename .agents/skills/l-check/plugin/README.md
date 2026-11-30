@@ -16,11 +16,11 @@ waterfall 语义（`docs/cordis-tutorial/04-events.zh.md`）：监听器不调�
 
 ## 安装（需要你在本机终端执行）
 
-沙箱里 `.dsh/profiles/desktop` 的 plugin 注册文件改不动（node_modules 权限），这几步由航宇本机跑：
+沙箱里 `.dsh/profiles/desktop` 的 plugin 注册文件改不动（node_modules 权限），这几步需要在你本机终端跑：
 
 ```bash
 # 1. 复制插件到 DSH profile
-cp l-gate.ts "C:/Users/LHYZYRX/.dsh/profiles/desktop/plugins/l-gate.ts"
+cp l-gate.ts "<DSH profile 目录>/plugins/l-gate.ts"
 
 # 2. 在 cordis.patch.yml 注册（打开后找到插件列表，追加一行）
 #    - name: './plugins/l-gate.ts'

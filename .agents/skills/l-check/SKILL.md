@@ -58,5 +58,5 @@ python <skill目录>/scripts/l-check.py rot      <工作区路径>           # �
 `gate` 脚本是软检查——靠 Agent 记得跑。真正的硬拦需要 DSH 插件：
 
 - `plugin/l-gate.ts` 用 `tools/pre-execute` waterfall + `fs/edit-intent` gate，在编辑工具执行前检查判定行，没有就否决。
-- 安装步骤见 `plugin/README.md`，需要航宇在本机终端注册到 cordis.patch.yml。
+- 安装步骤见 `plugin/README.md`，需要在你本机终端注册到 cordis.patch.yml。
 - 未安装时，`gate` 脚本仍是第二道防线。

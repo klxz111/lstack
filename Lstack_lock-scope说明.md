@@ -4,16 +4,12 @@
 
 ## 安装
 
-Skill 必须放进 **DSH 工作区**才被加载。当前文件在：
+Skill 必须放进 **DSH 工作区**才被加载。对应本仓库的 `.agents/skills/l-lock/`（早期名为 `lock-scope`，已重命名并扩写）：
 
-```
-C:/Users/LHYZYRX/WorkBuddy/2026-11-27-16-04-49/.agents/skills/lock-scope/SKILL.md
-```
-
-把整个 `lock-scope` 目录复制到你的目标工作区：
+把整个 `l-lock` 目录复制到你的目标工作区：
 
 ```bash
-cp -r "C:/Users/LHYZYRX/WorkBuddy/2026-11-27-16-04-49/.agents/skills/lock-scope" "<你的工作区>/.agents/skills/"
+cp -r "/path/to/Lstack/.agents/skills/l-lock" "<你的工作区>/.agents/skills/"
 ```
 
 DSH 启动时会扫描 `.agents/skills/`，不需要额外注册。它的 frontmatter 只有两个字段（`name`、`description`），与官方自带 skill 格式一致（已对照 `dsh-code-review/SKILL.md`）。
